@@ -52,7 +52,7 @@
 
 ---
 
-[浏览代码仓库](https://github.com/orgs/PPRT-FSAC-team/repositories) · [开发与贡献指南](https://github.com/PPRT-FSAC-team/.github/blob/main/CONTRIBUTING.md) · [天津大学机械工程学院](https://me.tju.edu.cn/)
+[浏览代码仓库](https://github.com/orgs/PPRT-FSAC-team/repositories) · [天津大学机械工程学院](https://me.tju.edu.cn/)
 
 <details>
 <summary>车队介绍资料</summary>
